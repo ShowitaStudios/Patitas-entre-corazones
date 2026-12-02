@@ -252,14 +252,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SlideshowManager
   imagenDisplay: {fileID: 1408695677}
   listaSlides:
-  - {fileID: 21300000, guid: 0913f50d9d8b3754589bbd4a23b9535a, type: 3}
-  - {fileID: 21300000, guid: 83db7ff870438e84583773fa1d0567a7, type: 3}
-  - {fileID: 21300000, guid: 66ffc6a4ebb1a164bbac893e06b1c900, type: 3}
-  - {fileID: 21300000, guid: 7bcf7c04e1838a14091090a4dddc6719, type: 3}
-  - {fileID: 21300000, guid: fd066d32eeded4e4fa79d0c266aef3d1, type: 3}
-  - {fileID: 21300000, guid: 7863452e1df2f7749b9b957a14ff19f9, type: 3}
-  - {fileID: 21300000, guid: 4aeb5bb7c7cfc9e4d9ed9a46ba92fa04, type: 3}
-  - {fileID: 21300000, guid: ac674a974ed51d746af5a4b53fb87031, type: 3}
+  - {fileID: 21300000, guid: d7fcc0070b3162b4eb64478d24b5116d, type: 3}
+  - {fileID: 21300000, guid: 227f2797166f63f438c43c798a6744ef, type: 3}
+  - {fileID: 21300000, guid: 1f32a234f1d55d74d9edb65bde579cca, type: 3}
+  - {fileID: 21300000, guid: 5c169e405bc05874cb02bfe0d469f290, type: 3}
+  - {fileID: 21300000, guid: 15682f69ef6540b43929925525fe9604, type: 3}
+  - {fileID: 21300000, guid: b32d0e3c306a51143804d34d0a1d192a, type: 3}
+  - {fileID: 21300000, guid: 56bedf0f8269874449884615a1506f0c, type: 3}
+  - {fileID: 21300000, guid: 9408b517dc053984ba75df9caa315383, type: 3}
   tiempoPorSlide: 3
   nombreEscenaJuego: CasaCompletaTestScene
 --- !u!4 &569086056

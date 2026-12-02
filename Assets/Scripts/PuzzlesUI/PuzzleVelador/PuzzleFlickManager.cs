@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
+using FMODUnity;
 
 public class PuzzleFlickManager : MonoBehaviour
 {
@@ -15,6 +16,9 @@ public class PuzzleFlickManager : MonoBehaviour
     [Header("Elementos del Puzzle")]
     [Tooltip("Si queda vacío, busca automáticamente los ElementoFlickPuzzle hijos al iniciar.")]
     [SerializeField] private List<ElementoFlickPuzzle> elementos = new List<ElementoFlickPuzzle>();
+
+    [Header("Sonidos FMOD")]
+    // [SerializeField] private FMODUnity.EventReference Nombredeejemploolanato
 
     [Header("Cierre Automático")]
     [Tooltip("Canvas u objeto raíz a cerrar al completar. Si queda vacío, busca el Canvas padre automáticamente.")]
@@ -48,6 +52,7 @@ public class PuzzleFlickManager : MonoBehaviour
     private PuzzleManager puzzleManager;
     private Coroutine rutinaCierre;
     private bool puzzleCompletado = false;
+    // private float ultimoTiempoSonidoMovimiento = -999f;
 
     public RectTransform AreaPanel => areaPanel;
     public float MargenSalida => margenSalida;
@@ -105,10 +110,17 @@ public class PuzzleFlickManager : MonoBehaviour
         }
     }
 
+    public void NotificarMovimientoObjeto()
+    {
+        // Sonido de movimiento objeto va aca
+    }
+
     public void NotificarElementoFuera(ElementoFlickPuzzle elemento)
     {
         if (puzzleCompletado || elemento == null) return;
         if (!elementosCompletados.Add(elemento)) return;
+
+        // Cuando sacas un objeto va a aca
 
         int totalObjetivo = elementos.Count > 0 ? elementos.Count : 6;
         if (elementosCompletados.Count >= totalObjetivo)
@@ -120,6 +132,8 @@ public class PuzzleFlickManager : MonoBehaviour
     private void CompletarPuzzle()
     {
         puzzleCompletado = true;
+
+        // Sonido al completar el puzzle va aca
 
         if (registrarEnZonaAlCompletar && zonaAsociada != null)
         {
