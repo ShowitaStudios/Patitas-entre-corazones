@@ -19,7 +19,7 @@ MonoBehaviour:
     Data3: -146150511
     Data4: -1203202148
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -46,7 +46,7 @@ MonoBehaviour:
     Data3: 442376086
     Data4: 1378546374
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -73,7 +73,7 @@ MonoBehaviour:
     Data3: 1714297501
     Data4: 753143564
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -101,7 +101,7 @@ MonoBehaviour:
     Data3: -1236911214
     Data4: 1755460996
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -128,7 +128,7 @@ MonoBehaviour:
     Data3: 1753096633
     Data4: -1198511
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -164,6 +164,33 @@ MonoBehaviour:
   - Nego
   - Nega
   Exists: 1
+--- !u!114 &-6184876255799369390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/DragNMovePuzzle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/DragNMovePuzzle
+  Guid:
+    Data1: -1202862193
+    Data2: 1206713321
+    Data3: -1102743894
+    Data4: -844380830
+  Banks:
+  - {fileID: 8432049331062123960}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 240
 --- !u!114 &-4939701356717826456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -183,7 +210,7 @@ MonoBehaviour:
     Data3: -496512359
     Data4: 2006798136
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -210,7 +237,7 @@ MonoBehaviour:
     Data3: -1243800681
     Data4: -959734848
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -237,7 +264,7 @@ MonoBehaviour:
     Data3: 1284984234
     Data4: -1268088456
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -264,7 +291,7 @@ MonoBehaviour:
     Data3: -334522236
     Data4: -2084432508
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -291,7 +318,7 @@ MonoBehaviour:
     Data3: 3849653
     Data4: 728758914
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -318,7 +345,7 @@ MonoBehaviour:
     Data3: 440588178
     Data4: 902131600
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -345,7 +372,7 @@ MonoBehaviour:
     Data3: 1854998699
     Data4: -1847511114
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -372,7 +399,7 @@ MonoBehaviour:
     Data3: 567198655
     Data4: 1191301775
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -399,7 +426,7 @@ MonoBehaviour:
     Data3: -2004599906
     Data4: 2036004857
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -453,7 +480,7 @@ MonoBehaviour:
     Data3: -1416228680
     Data4: -1124632777
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -461,26 +488,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 444
---- !u!114 &-289644076038436836
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Master.strings.bank
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
-  Path: ../../NewTituloFMOD/FMODTITULO/Build/Desktop/Master.strings.bank
-  Name: Master.strings
-  StudioPath: bank:/Master.strings
-  lastModified: 639310617057436623
-  FileSizes:
-  - Name: Desktop
-    Value: 2412
-  Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -494,8 +501,8 @@ MonoBehaviour:
   m_Name: FMODStudioCache
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EventCache
   EditorBanks:
-  - {fileID: -289644076038436836}
-  - {fileID: 5174792285052151155}
+  - {fileID: 5859473109746595990}
+  - {fileID: 8432049331062123960}
   EditorEvents:
   - {fileID: 3897044480893937597}
   - {fileID: 3166674926886811112}
@@ -528,12 +535,15 @@ MonoBehaviour:
   - {fileID: 2096680103601603027}
   - {fileID: -7761657980572044981}
   - {fileID: -7607060540372143230}
+  - {fileID: -6184876255799369390}
+  - {fileID: 1460446720423891446}
+  - {fileID: 661862583710034565}
   EditorParameters: []
   MasterBanks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   StringsBanks:
-  - {fileID: -289644076038436836}
-  cacheTime: 639310617057436623
+  - {fileID: 5859473109746595990}
+  cacheTime: 639320842271864438
   cacheVersion: 131637
 --- !u!114 &99900535112223129
 MonoBehaviour:
@@ -554,7 +564,7 @@ MonoBehaviour:
     Data3: 1549528710
     Data4: 1121956795
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 1
   IsOneShot: 0
@@ -562,6 +572,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2400
+--- !u!114 &661862583710034565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/WhooshMoveObjectPuzzle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/WhooshMoveObjectPuzzle
+  Guid:
+    Data1: -1272088980
+    Data2: 1224399132
+    Data3: -510609020
+    Data4: 10153789
+  Banks:
+  - {fileID: 8432049331062123960}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 315
 --- !u!114 &1085955216552445392
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -581,7 +618,7 @@ MonoBehaviour:
     Data3: 1460544444
     Data4: -1332201273
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -589,6 +626,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 15757
+--- !u!114 &1460446720423891446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SoltarOBJ2
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SoltarOBJ2
+  Guid:
+    Data1: -1065965668
+    Data2: 1298199454
+    Data3: 483821237
+    Data4: 1137776256
+  Banks:
+  - {fileID: 8432049331062123960}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 137
 --- !u!114 &2096680103601603027
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -608,7 +672,7 @@ MonoBehaviour:
     Data3: 1151580830
     Data4: 220958167
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -636,7 +700,7 @@ MonoBehaviour:
     Data3: -1514049604
     Data4: -1767559653
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -664,7 +728,7 @@ MonoBehaviour:
     Data3: 314228404
     Data4: 1202028376
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -691,7 +755,7 @@ MonoBehaviour:
     Data3: 1072074370
     Data4: -1315486175
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -718,7 +782,7 @@ MonoBehaviour:
     Data3: -308092538
     Data4: 1404507764
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
@@ -745,7 +809,7 @@ MonoBehaviour:
     Data3: 2144008339
     Data4: 320227015
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -772,7 +836,7 @@ MonoBehaviour:
     Data3: -1510460779
     Data4: 740235196
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -780,26 +844,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2000
---- !u!114 &5174792285052151155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Master.bank
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
-  Path: ../../NewTituloFMOD/FMODTITULO/Build/Desktop/Master.bank
-  Name: Master
-  StudioPath: bank:/Master
-  lastModified: 639310617057393817
-  FileSizes:
-  - Name: Desktop
-    Value: 12604608
-  Exists: 1
 --- !u!114 &5229697968284621458
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -819,7 +863,7 @@ MonoBehaviour:
     Data3: -1573913947
     Data4: 732816218
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -846,7 +890,7 @@ MonoBehaviour:
     Data3: -2097446733
     Data4: -1597163050
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -873,7 +917,7 @@ MonoBehaviour:
     Data3: 1409654914
     Data4: -596743229
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -881,6 +925,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1000
+--- !u!114 &5859473109746595990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: ../../TITULONUEVO/NewTituloFMOD/FMODTITULO/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639320842271864438
+  FileSizes:
+  - Name: Desktop
+    Value: 2564
+  Exists: 1
 --- !u!114 &6082680694401160538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -924,7 +988,7 @@ MonoBehaviour:
     Data3: -2058509412
     Data4: -721065340
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -951,7 +1015,7 @@ MonoBehaviour:
     Data3: 1849080717
     Data4: 1229839112
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -959,6 +1023,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2000
+--- !u!114 &8432049331062123960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: ../../TITULONUEVO/NewTituloFMOD/FMODTITULO/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639320842271818434
+  FileSizes:
+  - Name: Desktop
+    Value: 12622048
+  Exists: 1
 --- !u!114 &8793848724103837610
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -978,7 +1062,7 @@ MonoBehaviour:
     Data3: 1059720576
     Data4: 896878176
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -1005,7 +1089,7 @@ MonoBehaviour:
     Data3: 1118708132
     Data4: 813220852
   Banks:
-  - {fileID: 5174792285052151155}
+  - {fileID: 8432049331062123960}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1

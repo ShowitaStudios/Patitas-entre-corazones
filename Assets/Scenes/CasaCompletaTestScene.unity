@@ -3353,6 +3353,8 @@ GameObject:
   - component: {fileID: 158836593}
   - component: {fileID: 158836592}
   - component: {fileID: 158836595}
+  - component: {fileID: 158836597}
+  - component: {fileID: 158836598}
   m_Layer: 5
   m_Name: PuzzleVeladorCanvas
   m_TagString: Untagged
@@ -3495,6 +3497,8 @@ MonoBehaviour:
   - {fileID: 1193656427}
   - {fileID: 1446832464}
   - {fileID: 1688812754}
+  sonidoSalirZona: {fileID: 158836597}
+  sonidoDeslizar: {fileID: 158836598}
   objetoACerrar: {fileID: 158836588}
   cerrarAlCompletar: 1
   esperaAntesDeCerrar: 1.5
@@ -3535,6 +3539,68 @@ MonoBehaviour:
   onAlCerrarCanvas:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &158836597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158836588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1202862193
+      Data2: 1206713321
+      Data3: -1102743894
+      Data4: -844380830
+    Path: event:/DragNMovePuzzle
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!114 &158836598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158836588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1272088980
+      Data2: 1224399132
+      Data3: -510609020
+      Data4: 10153789
+    Path: event:/WhooshMoveObjectPuzzle
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &164431451
 GameObject:
   m_ObjectHideFlags: 0
@@ -9321,7 +9387,7 @@ Transform:
   m_GameObject: {fileID: 495097497}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.99832773, z: -0, w: -0.057807673}
-  m_LocalPosition: {x: 6.17, y: 15.73, z: 30.14}
+  m_LocalPosition: {x: -68.45, y: 11.2, z: -41}
   m_LocalScale: {x: 2.88127, y: 2.88127, z: 2.88127}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -9960,9 +10026,6 @@ GameObject:
   m_Component:
   - component: {fileID: 522877240}
   - component: {fileID: 522877244}
-  - component: {fileID: 522877243}
-  - component: {fileID: 522877242}
-  - component: {fileID: 522877241}
   m_Layer: 5
   m_Name: Pieza_3
   m_TagString: Untagged
@@ -9990,99 +10053,6 @@ RectTransform:
   m_AnchoredPosition: {x: 165.16528, y: 231.06628}
   m_SizeDelta: {x: 100, y: 146}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &522877241
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 522877239}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 402121528
-      Data2: 1114029671
-      Data3: 2144008339
-      Data4: 320227015
-    Path: event:/SFX/Puzzles/PickObjetoCaja
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &522877242
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 522877239}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -797702996
-      Data2: 1295882694
-      Data3: -1573913947
-      Data4: 732816218
-    Path: event:/SFX/Puzzles/DropAnyObject
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &522877243
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 522877239}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -1234154065
-      Data2: 1338638213
-      Data3: -1510460779
-      Data4: 740235196
-    Path: event:/SFX/Puzzles/Drop_basura
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!114 &522877244
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14704,11 +14674,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1711555948
-      Data2: 1172570936
-      Data3: 1714297501
-      Data4: 753143564
-    Path: event:/SFX/Puzzles/Cocina/DropObjetoCaja
+      Data1: -1065965668
+      Data2: 1298199454
+      Data3: 483821237
+      Data4: 1137776256
+    Path: event:/SoltarOBJ2
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -14716,9 +14686,7 @@ MonoBehaviour:
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
-  Params:
-  - Name: Parameter 1
-    Value: 4
+  Params: []
   OverrideAttenuation: 0
   OverrideMinDistance: 1
   OverrideMaxDistance: 20
@@ -15022,9 +14990,6 @@ GameObject:
   m_Component:
   - component: {fileID: 824491602}
   - component: {fileID: 824491606}
-  - component: {fileID: 824491605}
-  - component: {fileID: 824491604}
-  - component: {fileID: 824491603}
   m_Layer: 5
   m_Name: Pieza_5
   m_TagString: Untagged
@@ -15052,99 +15017,6 @@ RectTransform:
   m_AnchoredPosition: {x: 36.476196, y: -34.207245}
   m_SizeDelta: {x: 100, y: 146}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &824491603
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 824491601}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 402121528
-      Data2: 1114029671
-      Data3: 2144008339
-      Data4: 320227015
-    Path: event:/SFX/Puzzles/PickObjetoCaja
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &824491604
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 824491601}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -797702996
-      Data2: 1295882694
-      Data3: -1573913947
-      Data4: 732816218
-    Path: event:/SFX/Puzzles/DropAnyObject
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &824491605
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 824491601}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -1234154065
-      Data2: 1338638213
-      Data3: -1510460779
-      Data4: 740235196
-    Path: event:/SFX/Puzzles/Drop_basura
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!114 &824491606
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17544,9 +17416,6 @@ GameObject:
   m_Component:
   - component: {fileID: 984944959}
   - component: {fileID: 984944963}
-  - component: {fileID: 984944962}
-  - component: {fileID: 984944961}
-  - component: {fileID: 984944960}
   m_Layer: 5
   m_Name: Pieza_6
   m_TagString: Untagged
@@ -17574,99 +17443,6 @@ RectTransform:
   m_AnchoredPosition: {x: -179.47693, y: 60.151947}
   m_SizeDelta: {x: 100, y: 146}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &984944960
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 984944958}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 402121528
-      Data2: 1114029671
-      Data3: 2144008339
-      Data4: 320227015
-    Path: event:/SFX/Puzzles/PickObjetoCaja
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &984944961
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 984944958}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -797702996
-      Data2: 1295882694
-      Data3: -1573913947
-      Data4: 732816218
-    Path: event:/SFX/Puzzles/DropAnyObject
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &984944962
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 984944958}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -1234154065
-      Data2: 1338638213
-      Data3: -1510460779
-      Data4: 740235196
-    Path: event:/SFX/Puzzles/Drop_basura
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!114 &984944963
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20803,6 +20579,8 @@ GameObject:
   - component: {fileID: 1165245483}
   - component: {fileID: 1165245484}
   - component: {fileID: 1165245485}
+  - component: {fileID: 1165245490}
+  - component: {fileID: 1165245489}
   m_Layer: 5
   m_Name: PuzzleRecuerdosCanvas
   m_TagString: Untagged
@@ -20926,7 +20704,7 @@ MonoBehaviour:
       Data2: 1229364454
       Data3: -2097446733
       Data4: -1597163050
-    Path: event:/SFX/Puzzles/Cocina/PuzzleResuelto
+    Path: event:/SFX/Puzzles/PuzzleResuelto
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -20959,6 +20737,8 @@ MonoBehaviour:
   - {fileID: 1193656427}
   - {fileID: 1446832464}
   - {fileID: 1688812754}
+  sonidoSalirZona: {fileID: 1165245490}
+  sonidoDeslizar: {fileID: 1165245489}
   objetoACerrar: {fileID: 1165245481}
   cerrarAlCompletar: 0
   esperaAntesDeCerrar: 1.5
@@ -21062,6 +20842,68 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &1165245489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165245481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1272088980
+      Data2: 1224399132
+      Data3: -510609020
+      Data4: 10153789
+    Path: event:/WhooshMoveObjectPuzzle
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!114 &1165245490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165245481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1202862193
+      Data2: 1206713321
+      Data3: -1102743894
+      Data4: -844380830
+    Path: event:/DragNMovePuzzle
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!4 &1165798609 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b856d6167098f0d4897374053edb23dc, type: 3}
@@ -22128,9 +21970,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1214537690}
   - component: {fileID: 1214537694}
-  - component: {fileID: 1214537693}
-  - component: {fileID: 1214537692}
-  - component: {fileID: 1214537691}
   m_Layer: 5
   m_Name: Pieza_4
   m_TagString: Untagged
@@ -22158,99 +21997,6 @@ RectTransform:
   m_AnchoredPosition: {x: 287.68848, y: 37.00711}
   m_SizeDelta: {x: 100, y: 146}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1214537691
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1214537689}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -797702996
-      Data2: 1295882694
-      Data3: -1573913947
-      Data4: 732816218
-    Path: event:/SFX/Puzzles/DropAnyObject
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &1214537692
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1214537689}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 402121528
-      Data2: 1114029671
-      Data3: 2144008339
-      Data4: 320227015
-    Path: event:/SFX/Puzzles/PickObjetoCaja
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &1214537693
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1214537689}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -1234154065
-      Data2: 1338638213
-      Data3: -1510460779
-      Data4: 740235196
-    Path: event:/SFX/Puzzles/Drop_basura
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!114 &1214537694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25740,11 +25486,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1711555948
-      Data2: 1172570936
-      Data3: 1714297501
-      Data4: 753143564
-    Path: event:/SFX/Puzzles/Cocina/DropObjetoCaja
+      Data1: -1065965668
+      Data2: 1298199454
+      Data3: 483821237
+      Data4: 1137776256
+    Path: event:/SoltarOBJ2
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -25752,9 +25498,7 @@ MonoBehaviour:
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
-  Params:
-  - Name: Parameter 1
-    Value: 0
+  Params: []
   OverrideAttenuation: 0
   OverrideMinDistance: 1
   OverrideMaxDistance: 20
@@ -35743,11 +35487,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1711555948
-      Data2: 1172570936
-      Data3: 1714297501
-      Data4: 753143564
-    Path: event:/SFX/Puzzles/Cocina/DropObjetoCaja
+      Data1: -1065965668
+      Data2: 1298199454
+      Data3: 483821237
+      Data4: 1137776256
+    Path: event:/SoltarOBJ2
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -35755,9 +35499,7 @@ MonoBehaviour:
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
-  Params:
-  - Name: Parameter 1
-    Value: 1
+  Params: []
   OverrideAttenuation: 0
   OverrideMinDistance: 1
   OverrideMaxDistance: 20
@@ -36444,11 +36186,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1711555948
-      Data2: 1172570936
-      Data3: 1714297501
-      Data4: 753143564
-    Path: event:/SFX/Puzzles/Cocina/DropObjetoCaja
+      Data1: -1065965668
+      Data2: 1298199454
+      Data3: 483821237
+      Data4: 1137776256
+    Path: event:/SoltarOBJ2
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -36456,9 +36198,7 @@ MonoBehaviour:
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
-  Params:
-  - Name: Parameter 1
-    Value: 2
+  Params: []
   OverrideAttenuation: 0
   OverrideMinDistance: 1
   OverrideMaxDistance: 20
@@ -38429,8 +38169,8 @@ MonoBehaviour:
   NonRigidbodyVelocity: 0
   Params: []
   OverrideAttenuation: 1
-  OverrideMinDistance: 13.3
-  OverrideMaxDistance: 33.61
+  OverrideMinDistance: 16
+  OverrideMaxDistance: 79.41
 --- !u!65 &1975427252
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -39374,9 +39114,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2023618130}
   - component: {fileID: 2023618134}
-  - component: {fileID: 2023618133}
-  - component: {fileID: 2023618132}
-  - component: {fileID: 2023618131}
   m_Layer: 5
   m_Name: Pieza_1
   m_TagString: Untagged
@@ -39404,99 +39141,6 @@ RectTransform:
   m_AnchoredPosition: {x: -215.61475, y: 264}
   m_SizeDelta: {x: 100, y: 146}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2023618131
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2023618129}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -797702996
-      Data2: 1295882694
-      Data3: -1573913947
-      Data4: 732816218
-    Path: event:/SFX/Puzzles/DropAnyObject
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &2023618132
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2023618129}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -1234154065
-      Data2: 1338638213
-      Data3: -1510460779
-      Data4: 740235196
-    Path: event:/SFX/Puzzles/Drop_basura
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &2023618133
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2023618129}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 402121528
-      Data2: 1114029671
-      Data3: 2144008339
-      Data4: 320227015
-    Path: event:/SFX/Puzzles/PickObjetoCaja
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!114 &2023618134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40399,9 +40043,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2069103767}
   - component: {fileID: 2069103771}
-  - component: {fileID: 2069103770}
-  - component: {fileID: 2069103769}
-  - component: {fileID: 2069103768}
   m_Layer: 5
   m_Name: Pieza_2
   m_TagString: Untagged
@@ -40429,99 +40070,6 @@ RectTransform:
   m_AnchoredPosition: {x: -6.7147217, y: 308.51282}
   m_SizeDelta: {x: 100, y: 146}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2069103768
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2069103766}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 402121528
-      Data2: 1114029671
-      Data3: 2144008339
-      Data4: 320227015
-    Path: event:/SFX/Puzzles/PickObjetoCaja
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &2069103769
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2069103766}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -797702996
-      Data2: 1295882694
-      Data3: -1573913947
-      Data4: 732816218
-    Path: event:/SFX/Puzzles/DropAnyObject
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &2069103770
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2069103766}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: -1234154065
-      Data2: 1338638213
-      Data3: -1510460779
-      Data4: 740235196
-    Path: event:/SFX/Puzzles/Drop_basura
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!114 &2069103771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41159,11 +40707,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1711555948
-      Data2: 1172570936
-      Data3: 1714297501
-      Data4: 753143564
-    Path: event:/SFX/Puzzles/Cocina/DropObjetoCaja
+      Data1: -1065965668
+      Data2: 1298199454
+      Data3: 483821237
+      Data4: 1137776256
+    Path: event:/SoltarOBJ2
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -41171,9 +40719,7 @@ MonoBehaviour:
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
-  Params:
-  - Name: Parameter 1
-    Value: 3
+  Params: []
   OverrideAttenuation: 0
   OverrideMinDistance: 1
   OverrideMaxDistance: 20

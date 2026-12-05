@@ -18,7 +18,8 @@ public class PuzzleFlickManager : MonoBehaviour
     [SerializeField] private List<ElementoFlickPuzzle> elementos = new List<ElementoFlickPuzzle>();
 
     [Header("Sonidos FMOD")]
-    // [SerializeField] private FMODUnity.EventReference Nombredeejemploolanato
+    [SerializeField] private StudioEventEmitter sonidoSalirZona;
+    [SerializeField] private StudioEventEmitter sonidoDeslizar;
 
     [Header("Cierre Automático")]
     [Tooltip("Canvas u objeto raíz a cerrar al completar. Si queda vacío, busca el Canvas padre automáticamente.")]
@@ -113,6 +114,7 @@ public class PuzzleFlickManager : MonoBehaviour
     public void NotificarMovimientoObjeto()
     {
         // Sonido de movimiento objeto va aca
+        sonidoDeslizar?.Play();
     }
 
     public void NotificarElementoFuera(ElementoFlickPuzzle elemento)
@@ -121,6 +123,7 @@ public class PuzzleFlickManager : MonoBehaviour
         if (!elementosCompletados.Add(elemento)) return;
 
         // Cuando sacas un objeto va a aca
+        sonidoSalirZona?.Play();    
 
         int totalObjetivo = elementos.Count > 0 ? elementos.Count : 6;
         if (elementosCompletados.Count >= totalObjetivo)
