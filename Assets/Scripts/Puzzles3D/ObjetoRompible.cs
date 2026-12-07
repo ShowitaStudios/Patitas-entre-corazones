@@ -1,6 +1,7 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 using FMODUnity;
-//libreria del fmod
 
 [RequireComponent(typeof(Rigidbody))]
 public class ObjetoRompible : MonoBehaviour
@@ -10,21 +11,22 @@ public class ObjetoRompible : MonoBehaviour
     [SerializeField] private float velocidadMinimaRuptura = 3.0f;
 
     [Header("Identificador para Persistencia")]
-    [Tooltip("Escribe un ID único para este objeto si quieres que no vuelva a aparecer al cambiar de escena (Ej: 'Florero_Sala_01')")]
     [SerializeField] private string idUnicoObjeto;
 
     [Header("Progreso del Nivel")]
-    [Tooltip("Marca esta casilla si romper este objeto cuenta como uno de los objetivos del nivel")]
     [SerializeField] private bool cuentaComoObjetivoNivel = false;
 
     [Header("Zona de Puzzles (Opcional)")]
-    [Tooltip("Arrastra aquí el trigger de la zona a la que pertenece este objeto si quieres actualizar su contador visual")]
     [SerializeField] private PuzzleZonaTrigger zonaTriggerAsociada;
 
     [Header("Efectos al Romperse")]
     [SerializeField] private GameObject prefabObjetoRoto;
-    //Asi va la variable para el sonido
     [SerializeField] private StudioEventEmitter sonidoRuptura;
+
+    [Header("Al Romperse")]
+    [Min(0f)]
+    [SerializeField] private float delayEventosAlRomperse = 0f;
+    [SerializeField] private UnityEvent alRomperse;
 
     private Rigidbody rb;
     private bool yaSeRompio = false;
@@ -59,33 +61,68 @@ public class ObjetoRompible : MonoBehaviour
     {
         if (yaSeRompio) return;
         yaSeRompio = true;
-        
+
         if (!string.IsNullOrEmpty(idUnicoObjeto) && GameManager.Instance != null)
         {
             GameManager.Instance.RegistrarPuzzleCompletado(idUnicoObjeto);
         }
-        
+
         if (cuentaComoObjetivoNivel && LevelProgressManager.Instance != null)
         {
             LevelProgressManager.Instance.RegistrarPuzzleResuelto();
         }
 
-        // Aquí conectamos con el trigger de zona, jefe:
         if (zonaTriggerAsociada != null)
         {
             zonaTriggerAsociada.RegistrarPuzzleZona();
         }
 
-        //Así va el sonido de ruptura
         if (sonidoRuptura != null)
         {
             sonidoRuptura.Play();
         }
-        
+
         if (prefabObjetoRoto != null)
         {
             Instantiate(prefabObjetoRoto, transform.position, transform.rotation);
         }
+
+        if (delayEventosAlRomperse > 0f)
+        {
+            OcultarYDesactivarFisicas();
+            StartCoroutine(EjecutarEventosConDelay());
+        }
+        else
+        {
+            alRomperse?.Invoke();
+            Destroy(gameObject);
+        }
+    }
+
+    private void OcultarYDesactivarFisicas()
+    {
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+            rb.isKinematic = true;
+        }
+
+        foreach (Collider col in GetComponentsInChildren<Collider>())
+        {
+            col.enabled = false;
+        }
+
+        foreach (Renderer rend in GetComponentsInChildren<Renderer>())
+        {
+            rend.enabled = false;
+        }
+    }
+
+    private IEnumerator EjecutarEventosConDelay()
+    {
+        yield return new WaitForSeconds(delayEventosAlRomperse);
+        alRomperse?.Invoke();
         Destroy(gameObject);
     }
 }

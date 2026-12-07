@@ -1,8 +1,19 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class CambiarImagenAlCompletarPuzzle : MonoBehaviour
 {
+    private static readonly List<CambiarImagenAlCompletarPuzzle> todasLasInstancias = new List<CambiarImagenAlCompletarPuzzle>();
+
+    [Header("Habitación")]
+    [Tooltip("Identificador de la habitación a la que pertenece este ícono (ej: 'Habitacion_1').")]
+    [SerializeField] private string idHabitacion = "";
+    [Tooltip("Si está activo, oculta o limpia la imagen al inicio hasta que se active su habitación (o se complete el puzzle).")]
+    [SerializeField] private bool ocultarAlIniciarSiNoEsHabitacionActiva = false;
+    [Tooltip("Si está activo, desactiva el GameObject de la Image al ocultar; si está apagado, limpia el sprite o desactiva el componente.")]
+    [SerializeField] private bool desactivarGameObjectAlOcultar = false;
+
     [Header("Imagen Objetivo")]
     [Tooltip("Componente Image UI cuyo sprite cambiará al completarse el puzzle.")]
     [SerializeField] private Image imagenObjetivo;
@@ -17,24 +28,52 @@ public class CambiarImagenAlCompletarPuzzle : MonoBehaviour
     [Tooltip("Si está activo, comprueba en Start() si este puzzle ya estaba completado en GameManager.")]
     [SerializeField] private bool aplicarSiYaEstabaCompletado = true;
 
-    private bool imagenAplicada = false;
+    private Sprite spriteInicial;
+    private Vector2 tamanoInicial;
+    private bool puzzleResuelto = false;
+
+    public string IdHabitacion => idHabitacion;
+    public bool PuzzleResuelto => puzzleResuelto;
+
+    private void OnEnable()
+    {
+        if (!todasLasInstancias.Contains(this))
+        {
+            todasLasInstancias.Add(this);
+        }
+    }
+
+    private void OnDisable()
+    {
+        todasLasInstancias.Remove(this);
+    }
 
     private void Awake()
     {
-        if (imagenObjetivo == null)
+        AsegurarImagenObjetivo();
+
+        if (imagenObjetivo != null)
         {
-            imagenObjetivo = GetComponent<Image>();
+            spriteInicial = imagenObjetivo.sprite;
+            tamanoInicial = imagenObjetivo.rectTransform.sizeDelta;
         }
     }
 
     private void Start()
     {
-        if (!aplicarSiYaEstabaCompletado || imagenAplicada) return;
-        if (string.IsNullOrWhiteSpace(idPuzzleEspecifico)) return;
-
-        if (GameManager.Instance != null && GameManager.Instance.EsPuzzleCompletado(idPuzzleEspecifico))
+        if (aplicarSiYaEstabaCompletado && !string.IsNullOrWhiteSpace(idPuzzleEspecifico))
         {
-            AplicarCambioImagen();
+            if (GameManager.Instance != null && GameManager.Instance.EsPuzzleCompletado(idPuzzleEspecifico))
+            {
+                puzzleResuelto = true;
+                AplicarCambioImagen();
+                return;
+            }
+        }
+
+        if (ocultarAlIniciarSiNoEsHabitacionActiva && !puzzleResuelto)
+        {
+            OcultarIcono();
         }
     }
 
@@ -53,10 +92,7 @@ public class CambiarImagenAlCompletarPuzzle : MonoBehaviour
 
     public void AplicarCambioImagen()
     {
-        if (imagenObjetivo == null)
-        {
-            imagenObjetivo = GetComponent<Image>();
-        }
+        AsegurarImagenObjetivo();
 
         if (imagenObjetivo == null)
         {
@@ -70,12 +106,85 @@ public class CambiarImagenAlCompletarPuzzle : MonoBehaviour
             return;
         }
 
-        imagenObjetivo.sprite = spriteAlCompletar;
-        imagenAplicada = true;
+        puzzleResuelto = true;
+        MostrarIcono();
+    }
 
-        if (ajustarTamanoNativo)
+    public void MostrarIcono()
+    {
+        AsegurarImagenObjetivo();
+        if (imagenObjetivo == null || !puzzleResuelto) return;
+
+        if (desactivarGameObjectAlOcultar)
+        {
+            imagenObjetivo.gameObject.SetActive(true);
+        }
+        else
+        {
+            imagenObjetivo.enabled = true;
+        }
+
+        if (spriteAlCompletar != null)
+        {
+            imagenObjetivo.sprite = spriteAlCompletar;
+        }
+
+        if (ajustarTamanoNativo && spriteAlCompletar != null)
         {
             imagenObjetivo.SetNativeSize();
+        }
+    }
+
+    public void OcultarIcono()
+    {
+        AsegurarImagenObjetivo();
+        if (imagenObjetivo == null) return;
+
+        if (desactivarGameObjectAlOcultar)
+        {
+            imagenObjetivo.gameObject.SetActive(false);
+        }
+        else
+        {
+            imagenObjetivo.sprite = spriteInicial;
+            imagenObjetivo.enabled = spriteInicial != null;
+            if (ajustarTamanoNativo)
+            {
+                imagenObjetivo.rectTransform.sizeDelta = tamanoInicial;
+            }
+        }
+    }
+
+    public static void ActivarHabitacion(string nuevoIdHabitacion)
+    {
+        for (int i = 0; i < todasLasInstancias.Count; i++)
+        {
+            CambiarImagenAlCompletarPuzzle item = todasLasInstancias[i];
+            if (item == null) continue;
+
+            if (!string.IsNullOrWhiteSpace(nuevoIdHabitacion) && item.idHabitacion == nuevoIdHabitacion)
+            {
+                if (item.puzzleResuelto)
+                {
+                    item.MostrarIcono();
+                }
+                else
+                {
+                    item.OcultarIcono();
+                }
+            }
+            else
+            {
+                item.OcultarIcono();
+            }
+        }
+    }
+
+    private void AsegurarImagenObjetivo()
+    {
+        if (imagenObjetivo == null)
+        {
+            imagenObjetivo = GetComponent<Image>();
         }
     }
 }

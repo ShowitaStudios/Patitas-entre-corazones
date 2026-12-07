@@ -621,6 +621,59 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &23149188
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 23149189}
+  - component: {fileID: 23149190}
+  m_Layer: 5
+  m_Name: IconsLiving
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &23149189
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23149188}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2035586695}
+  - {fileID: 392173469}
+  - {fileID: 2053855456}
+  m_Father: {fileID: 1998410125}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &23149190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23149188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b76a4a2064f79c34b96c92d4538c8748, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContenedorIconosHabitacion
+  idHabitacion: Living
+  ocultarAlIniciar: 1
 --- !u!1 &24677505
 GameObject:
   m_ObjectHideFlags: 0
@@ -1873,6 +1926,102 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 1
+--- !u!1 &86083445
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 86083446}
+  - component: {fileID: 86083449}
+  - component: {fileID: 86083448}
+  - component: {fileID: 86083447}
+  m_Layer: 5
+  m_Name: IconPuzzleOficina1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &86083446
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86083445}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2102170901}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -451, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &86083447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86083445}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: Oficina
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 86083448}
+  spriteAlCompletar: {fileID: 21300000, guid: 36c5cb205d6d09a4199feb3cfe67d7bb, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: TirarCajon
+  aplicarSiYaEstabaCompletado: 1
+--- !u!114 &86083448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86083445}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &86083449
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86083445}
+  m_CullTransparentMesh: 1
 --- !u!1001 &91548218
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2305,8 +2454,28 @@ MonoBehaviour:
   tagLampara: Lampara
   contarSoloUnaVezPorLampara: 1
   desactivarAlContar: 0
+  soltarLamparaAlEntrar: 1
+  nuevoPadreAlSoltar: {fileID: 136583475}
+  activarFisicaAlSoltar: 1
   zonaObjetivo: {fileID: 946822875}
   mostrarProgresoEnUI: 1
+  lamparasNecesariasParaCompletar: 1
+  ejecutarCompletadoSoloUnaVez: 1
+  alCompletarPuzzle:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 889809934}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Lampara
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!65 &107032795
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3534,6 +3703,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1385801161}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: BotarCajon
           m_BoolArgument: 0
         m_CallState: 2
   onAlCerrarCanvas:
@@ -7220,6 +7401,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 631110241}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: PostIt
+          m_BoolArgument: 0
+        m_CallState: 2
   sfxDespegarPapel: {fileID: 325336766}
   sfxPuzzleCompletado: {fileID: 325336765}
 --- !u!114 &325336765
@@ -8220,8 +8413,9 @@ GameObject:
   - component: {fileID: 392173469}
   - component: {fileID: 392173471}
   - component: {fileID: 392173470}
+  - component: {fileID: 392173472}
   m_Layer: 5
-  m_Name: IconPuzzle2
+  m_Name: IconPuzzleLiving2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8234,17 +8428,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 392173468}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1570031363}
+  m_Father: {fileID: 23149189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 625, y: 338}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -239.3, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &392173470
 MonoBehaviour:
@@ -8266,8 +8460,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b9a8766fc7b86d14eb4c300ff9719250, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -8284,6 +8478,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 392173468}
   m_CullTransparentMesh: 1
+--- !u!114 &392173472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392173468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: Living
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 392173470}
+  spriteAlCompletar: {fileID: 21300000, guid: 4c6346df4e6a5744eb73d0760e8579fa, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: FotoRota
+  aplicarSiYaEstabaCompletado: 1
 --- !u!1 &401940303
 GameObject:
   m_ObjectHideFlags: 0
@@ -9387,7 +9601,7 @@ Transform:
   m_GameObject: {fileID: 495097497}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.99832773, z: -0, w: -0.057807673}
-  m_LocalPosition: {x: -68.45, y: 11.2, z: -41}
+  m_LocalPosition: {x: 0.7067261, y: 21.694439, z: 34.133636}
   m_LocalScale: {x: 2.88127, y: 2.88127, z: 2.88127}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -11679,6 +11893,102 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bede371c1f41145428003df9f32c4208, type: 3}
   m_PrefabInstance: {fileID: 624869714}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &631110239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 631110240}
+  - component: {fileID: 631110243}
+  - component: {fileID: 631110242}
+  - component: {fileID: 631110241}
+  m_Layer: 5
+  m_Name: IconPuzzleHabitacion3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &631110240
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631110239}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1264873142}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -34, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &631110241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631110239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: HabitacionPrincipal
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 631110242}
+  spriteAlCompletar: {fileID: 21300000, guid: 064b444f578e3e941952b2368d42fded, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: PostIt
+  aplicarSiYaEstabaCompletado: 1
+--- !u!114 &631110242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631110239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &631110243
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631110239}
+  m_CullTransparentMesh: 1
 --- !u!1 &633277467 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 06abc6851e7dcfa46bbf153e60083a2a, type: 3}
@@ -16549,6 +16859,102 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.07184043, y: 0.16619687, z: 0.074704945}
   m_Center: {x: 0.013837489, y: 0.000000014900356, z: -0.00020010394}
+--- !u!1 &889809932
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 889809933}
+  - component: {fileID: 889809936}
+  - component: {fileID: 889809935}
+  - component: {fileID: 889809934}
+  m_Layer: 5
+  m_Name: IconPuzzleOficina2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &889809933
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 889809932}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2102170901}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -239.3, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &889809934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 889809932}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: Oficina
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 889809935}
+  spriteAlCompletar: {fileID: 21300000, guid: 7b50fbb4d0e737447933a449388b3963, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: Lampara
+  aplicarSiYaEstabaCompletado: 1
+--- !u!114 &889809935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 889809932}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &889809936
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 889809932}
+  m_CullTransparentMesh: 1
 --- !u!1 &894848502
 GameObject:
   m_ObjectHideFlags: 0
@@ -17043,6 +17449,7 @@ GameObject:
   - component: {fileID: 946822876}
   - component: {fileID: 946822875}
   - component: {fileID: 946822877}
+  - component: {fileID: 946822878}
   m_Layer: 0
   m_Name: OficinaZoneTrigger
   m_TagString: Untagged
@@ -17118,6 +17525,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaVolumenTriggerAsignable
   volumenHabitacion: {fileID: 1939163563}
   velocidadTransicion: 2
+--- !u!114 &946822878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 946822873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07a0b18cd6bc1dd43a365757ed7a9ec9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerHabitacionIconos
+  idHabitacion: Oficina
+  tagJugador: Player
+  activarAlEntrarTrigger: 1
 --- !u!1 &946862578
 GameObject:
   m_ObjectHideFlags: 0
@@ -18335,6 +18757,10 @@ MonoBehaviour:
   zonaTriggerAsociada: {fileID: 1070020011}
   prefabObjetoRoto: {fileID: 5649958634059062814, guid: f7f93b34e74db424cbc12ffea38ca433, type: 3}
   sonidoRuptura: {fileID: 1022616972}
+  delayEventosAlRomperse: 0
+  alRomperse:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!54 &1022616968
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -19213,6 +19639,7 @@ GameObject:
   - component: {fileID: 1070020012}
   - component: {fileID: 1070020011}
   - component: {fileID: 1070020013}
+  - component: {fileID: 1070020014}
   m_Layer: 0
   m_Name: HabitacionPrincipalZoneTrigger
   m_TagString: Untagged
@@ -19288,6 +19715,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaVolumenTriggerAsignable
   volumenHabitacion: {fileID: 2016378294}
   velocidadTransicion: 1
+--- !u!114 &1070020014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1070020009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07a0b18cd6bc1dd43a365757ed7a9ec9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerHabitacionIconos
+  idHabitacion: HabitacionPrincipal
+  tagJugador: Player
+  activarAlEntrarTrigger: 1
 --- !u!1 &1070609323
 GameObject:
   m_ObjectHideFlags: 0
@@ -20682,6 +21124,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 86083447}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: TirarCajon
           m_BoolArgument: 1
         m_CallState: 2
   sonidoPuzzleResuelto: {fileID: 1165245484}
@@ -22587,6 +23041,59 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.008859021, y: 0.0037808511, z: 0.0025940652}
   m_Center: {x: -0.00022413697, y: -6.6793546e-12, z: -0.00039422032}
+--- !u!1 &1264873141
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1264873142}
+  - component: {fileID: 1264873143}
+  m_Layer: 5
+  m_Name: IconsHabitacion
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1264873142
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1264873141}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1385801160}
+  - {fileID: 1535806445}
+  - {fileID: 631110240}
+  m_Father: {fileID: 1998410125}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1264873143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1264873141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b76a4a2064f79c34b96c92d4538c8748, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContenedorIconosHabitacion
+  idHabitacion: HabitacionPrincipal
+  ocultarAlIniciar: 1
 --- !u!1 &1266378012
 GameObject:
   m_ObjectHideFlags: 0
@@ -23331,6 +23838,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1535806446}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: DespertarDani
+          m_BoolArgument: 0
+        m_CallState: 2
   sfxAcierto: {fileID: 1295004978}
   sfxVictoria: {fileID: 1295004980}
   sfxFallo: {fileID: 1295004979}
@@ -23753,6 +24272,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 392173472}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: FotoRota
           m_BoolArgument: 0
         m_CallState: 2
   sonidoPuzzleResuelto: {fileID: 1306342948}
@@ -25639,6 +26170,102 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1503321991}
   m_SourcePrefab: {fileID: 100100000, guid: f13d6431e0f3eb54d9ef6ef3795037ae, type: 3}
+--- !u!1 &1385801159
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1385801160}
+  - component: {fileID: 1385801163}
+  - component: {fileID: 1385801162}
+  - component: {fileID: 1385801161}
+  m_Layer: 5
+  m_Name: IconPuzzleHabitacion1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1385801160
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1385801159}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1264873142}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -451, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1385801161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1385801159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: HabitacionPrincipal
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 1385801162}
+  spriteAlCompletar: {fileID: 21300000, guid: 36c5cb205d6d09a4199feb3cfe67d7bb, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: BotarCajon
+  aplicarSiYaEstabaCompletado: 1
+--- !u!114 &1385801162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1385801159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1385801163
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1385801159}
+  m_CullTransparentMesh: 1
 --- !u!1 &1393980886
 GameObject:
   m_ObjectHideFlags: 0
@@ -26392,6 +27019,22 @@ MonoBehaviour:
   zonaTriggerAsociada: {fileID: 1501225260}
   prefabObjetoRoto: {fileID: 6675385634019166356, guid: 60765b84c579bce4a80e16a4de4d8850, type: 3}
   sonidoRuptura: {fileID: 1446189610}
+  delayEventosAlRomperse: 0
+  alRomperse:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2053855459}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: VasoRoto
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!54 &1446189604
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -26455,23 +27098,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.933076, y: 4.774911, z: 2.933076}
   m_Center: {x: 0, y: 1.3874556, z: 0}
---- !u!114 &1446189609
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1446189601}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 93aef9af5bab516478d674832f5dea81, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PersistenciaPuzzle
-  idUnico: VasoRoto
-  destruirSiCompletado: 1
-  alEstarCompletado:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!114 &1446189610
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27680,6 +28306,7 @@ GameObject:
   - component: {fileID: 1501225259}
   - component: {fileID: 1501225261}
   - component: {fileID: 1501225260}
+  - component: {fileID: 1501225262}
   m_Layer: 0
   m_Name: LivingZoneTrigger
   m_TagString: Untagged
@@ -27741,6 +28368,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1501225262
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501225258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07a0b18cd6bc1dd43a365757ed7a9ec9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerHabitacionIconos
+  idHabitacion: Living
+  tagJugador: Player
+  activarAlEntrarTrigger: 1
 --- !u!1 &1503321989 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f13d6431e0f3eb54d9ef6ef3795037ae, type: 3}
@@ -28968,7 +29610,7 @@ MonoBehaviour:
             m_MethodName: ActivarCamaraCinematica
             m_Mode: 2
             m_Arguments:
-              m_ObjectArgument: {fileID: 614070917}
+              m_ObjectArgument: {fileID: 1810762473}
               m_ObjectArgumentAssemblyTypeName: UnityEngine.Camera, UnityEngine
               m_IntArgument: 0
               m_FloatArgument: 0
@@ -29051,7 +29693,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
     yaEjecutado: 0
-  - puzzlesObjetivo: 10
+  - puzzlesObjetivo: 11
     secuenciaAcciones:
     - delayAntesDeAccion: 0
       eventoAccion:
@@ -29189,6 +29831,102 @@ MonoBehaviour:
   - nombreZona: OficinaColor
     volumen: {fileID: 1939163563}
   velocidadTransicion: 0.75
+--- !u!1 &1535806444
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1535806445}
+  - component: {fileID: 1535806448}
+  - component: {fileID: 1535806447}
+  - component: {fileID: 1535806446}
+  m_Layer: 5
+  m_Name: IconPuzzleHabitacion2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1535806445
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535806444}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1264873142}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -239.3, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1535806446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535806444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: HabitacionPrincipal
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 1535806447}
+  spriteAlCompletar: {fileID: 21300000, guid: 9e194f0d8faa99640b0793fe2c4dfb01, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: DespertarDani
+  aplicarSiYaEstabaCompletado: 1
+--- !u!114 &1535806447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535806444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1535806448
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535806444}
+  m_CullTransparentMesh: 1
 --- !u!1 &1544077691 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 98d6c737f53adc847b04d5550927bf8a, type: 3}
@@ -30048,7 +30786,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1570031363
 RectTransform:
   m_ObjectHideFlags: 0
@@ -30062,9 +30800,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1998410125}
-  - {fileID: 2035586695}
-  - {fileID: 392173469}
-  - {fileID: 2053855456}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -37568,9 +38303,6 @@ PrefabInstance:
       addedObject: {fileID: 1446189603}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4e5ff383cbe962442856d16516da9927, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1446189609}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4e5ff383cbe962442856d16516da9927, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1446189608}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4e5ff383cbe962442856d16516da9927, type: 3}
       insertIndex: -1
@@ -38211,6 +38943,10 @@ MonoBehaviour:
   zonaTriggerAsociada: {fileID: 946822875}
   prefabObjetoRoto: {fileID: 5649958634059062814, guid: 192ce03126103664ea0052cfd6bc136f, type: 3}
   sonidoRuptura: {fileID: 1975427251}
+  delayEventosAlRomperse: 0
+  alRomperse:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!54 &1975427254
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -38619,7 +39355,10 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 23149189}
+  - {fileID: 1264873142}
+  - {fileID: 2102170901}
   m_Father: {fileID: 1570031363}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
@@ -39252,7 +39991,7 @@ GameObject:
   - component: {fileID: 2035586693}
   - component: {fileID: 2035586692}
   m_Layer: 5
-  m_Name: IconPuzzle1
+  m_Name: IconPuzzleLiving1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -39270,8 +40009,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: Living
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
   imagenObjetivo: {fileID: 2035586693}
-  spriteAlCompletar: {fileID: 21300000, guid: 23f17bf3ec140f741947eb60e1cf4404, type: 3}
+  spriteAlCompletar: {fileID: 21300000, guid: e9cc16ae89cbe4f4e8d134afac88272a, type: 3}
   ajustarTamanoNativo: 0
   idPuzzleEspecifico: PuzzleAbrirCaja
   aplicarSiYaEstabaCompletado: 1
@@ -39295,8 +40037,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b9a8766fc7b86d14eb4c300ff9719250, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -39320,17 +40062,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2035586691}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1570031363}
+  m_Father: {fileID: 23149189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 409, y: 338}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -451, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2036770034
 GameObject:
@@ -39873,8 +40615,9 @@ GameObject:
   - component: {fileID: 2053855456}
   - component: {fileID: 2053855458}
   - component: {fileID: 2053855457}
+  - component: {fileID: 2053855459}
   m_Layer: 5
-  m_Name: IconPuzzle3
+  m_Name: IconPuzzleLiving3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -39887,17 +40630,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2053855455}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1570031363}
+  m_Father: {fileID: 23149189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 826, y: 338}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -34, y: -177}
+  m_SizeDelta: {x: 200, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2053855457
 MonoBehaviour:
@@ -39919,8 +40662,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b9a8766fc7b86d14eb4c300ff9719250, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -39937,6 +40680,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2053855455}
   m_CullTransparentMesh: 1
+--- !u!114 &2053855459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2053855455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ffb5c12b6397ff4da866e00d3f648e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambiarImagenAlCompletarPuzzle
+  idHabitacion: Living
+  ocultarAlIniciarSiNoEsHabitacionActiva: 0
+  desactivarGameObjectAlOcultar: 1
+  imagenObjetivo: {fileID: 2053855457}
+  spriteAlCompletar: {fileID: 21300000, guid: ab74350be439f534380c22dbbe24ad23, type: 3}
+  ajustarTamanoNativo: 0
+  idPuzzleEspecifico: VasoRoto
+  aplicarSiYaEstabaCompletado: 1
 --- !u!1 &2055953205 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 14f9073b5c7486e42b1413c061e31869, type: 3}
@@ -40741,6 +41504,58 @@ MonoBehaviour:
   sonidoTomar: {fileID: 2094746945}
   sonidoDejar: {fileID: 2094746946}
   sonidoEncajar: {fileID: 2094746947}
+--- !u!1 &2102170900
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2102170901}
+  - component: {fileID: 2102170902}
+  m_Layer: 5
+  m_Name: IconsOficina
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2102170901
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102170900}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 86083446}
+  - {fileID: 889809933}
+  m_Father: {fileID: 1998410125}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2102170902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102170900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b76a4a2064f79c34b96c92d4538c8748, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContenedorIconosHabitacion
+  idHabitacion: Oficina
+  ocultarAlIniciar: 1
 --- !u!1 &2104383372
 GameObject:
   m_ObjectHideFlags: 0
@@ -41368,6 +42183,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1535806446}
+        m_TargetAssemblyTypeName: CambiarImagenAlCompletarPuzzle, Assembly-CSharp
+        m_MethodName: CambiarImagenSiCoincideID
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: DespertarDani
           m_BoolArgument: 0
         m_CallState: 2
   sonidoPuzzleResuelto: {fileID: 0}
