@@ -257,9 +257,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 1f32a234f1d55d74d9edb65bde579cca, type: 3}
   - {fileID: 21300000, guid: 5c169e405bc05874cb02bfe0d469f290, type: 3}
   - {fileID: 21300000, guid: 608daf42c92d537479c21b85f2bc9f77, type: 3}
-  - {fileID: 21300000, guid: 15682f69ef6540b43929925525fe9604, type: 3}
-  - {fileID: 21300000, guid: b32d0e3c306a51143804d34d0a1d192a, type: 3}
-  - {fileID: 21300000, guid: 56bedf0f8269874449884615a1506f0c, type: 3}
+  - {fileID: 21300000, guid: d02997d783ebd144c85813fcf4498809, type: 3}
+  - {fileID: 21300000, guid: 027c457f4af6933458e3742c13030eb2, type: 3}
+  - {fileID: 21300000, guid: 3c8fdc14879b27e48a529083bdb4f968, type: 3}
   - {fileID: 21300000, guid: 9e42e3bb976ae85488209854802d4ff1, type: 3}
   - {fileID: 21300000, guid: 9408b517dc053984ba75df9caa315383, type: 3}
   tiempoPorSlide: 3
