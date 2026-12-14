@@ -20,7 +20,15 @@ public class LamparaPuzzleTrigger : MonoBehaviour
     [Tooltip("Habilita isKinematic = false y useGravity = true en el Rigidbody al soltar.")]
     [SerializeField] private bool activarFisicaAlSoltar = true;
 
-    [Header("Progreso de Puzzles")]
+    [Header("Identificador y Progreso Global")]
+    [Tooltip("ID único opcional para persistencia en GameManager (ej: 'Puzzle_Lampara_Sala1').")]
+    [SerializeField] private string idUnicoPuzzle;
+    [Tooltip("Marca si contar/completar este puzzle suma a los puzzles globales en LevelProgressManager.")]
+    [SerializeField] private bool cuentaComoObjetivoNivel = true;
+    [Tooltip("Si está activo, suma al progreso global solo al alcanzar lamparasNecesariasParaCompletar; si está desactivado, suma cada vez que entra una lámpara válida.")]
+    [SerializeField] private bool sumarGlobalSoloAlCompletarPuzzle = false;
+
+    [Header("Zona de Puzzles (Opcional)")]
     [Tooltip("Zona de puzzles a sumar. Si queda vacío, busca un PuzzleZonaTrigger en la escena.")]
     [SerializeField] private PuzzleZonaTrigger zonaObjetivo;
     [SerializeField] private bool mostrarProgresoEnUI = true;
@@ -37,6 +45,7 @@ public class LamparaPuzzleTrigger : MonoBehaviour
     private readonly HashSet<int> lamparasContadas = new HashSet<int>();
     private int totalContadas = 0;
     private bool puzzleCompletado = false;
+    private bool progresoGlobalRegistrado = false;
 
     private void Awake()
     {
@@ -53,6 +62,23 @@ public class LamparaPuzzleTrigger : MonoBehaviour
 #else
             zonaObjetivo = Object.FindObjectOfType<PuzzleZonaTrigger>(true);
 #endif
+        }
+    }
+
+    private void Start()
+    {
+        if (!string.IsNullOrEmpty(idUnicoPuzzle) && GameManager.Instance != null)
+        {
+            if (GameManager.Instance.EsPuzzleCompletado(idUnicoPuzzle))
+            {
+                puzzleCompletado = true;
+                progresoGlobalRegistrado = true;
+
+                if (desactivarAlContar)
+                {
+                    gameObject.SetActive(false);
+                }
+            }
         }
     }
 
@@ -91,6 +117,12 @@ public class LamparaPuzzleTrigger : MonoBehaviour
         }
 
         totalContadas++;
+
+        if (!sumarGlobalSoloAlCompletarPuzzle)
+        {
+            RegistrarProgresoGlobal();
+        }
+
         EvaluarCompletadoPuzzle();
 
         if (desactivarAlContar)
@@ -135,7 +167,29 @@ public class LamparaPuzzleTrigger : MonoBehaviour
         if (totalContadas >= lamparasNecesariasParaCompletar)
         {
             puzzleCompletado = true;
+
+            if (sumarGlobalSoloAlCompletarPuzzle)
+            {
+                RegistrarProgresoGlobal();
+            }
+
             alCompletarPuzzle?.Invoke();
+        }
+    }
+
+    private void RegistrarProgresoGlobal()
+    {
+        if (progresoGlobalRegistrado) return;
+        progresoGlobalRegistrado = true;
+
+        if (!string.IsNullOrEmpty(idUnicoPuzzle) && GameManager.Instance != null)
+        {
+            GameManager.Instance.RegistrarPuzzleCompletado(idUnicoPuzzle);
+        }
+
+        if (cuentaComoObjetivoNivel && LevelProgressManager.Instance != null)
+        {
+            LevelProgressManager.Instance.RegistrarPuzzleResuelto();
         }
     }
 }
